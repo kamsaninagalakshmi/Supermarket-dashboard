@@ -2,6 +2,9 @@
 
 ## Project Overview
 This project is an interactive supermarket sales dashboard created using Microsoft Power BI to analyze sales performance.
+## Dashboard Preview
+
+![Supermarket Dashboard](supermarket%20dashboard%20screenshot.png)
 
 ## Tools Used
 - Microsoft Power BI
